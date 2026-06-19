@@ -1,1 +1,32 @@
-modLoader=\"javafxmod\"\nloaderVersion=\"[1,)\"\nlicense=\"MIT\"\n\n[[mods]]\nmodId=\"gauntlets\"\nversion=\"${file.jarVersion}\"\ndisplayName=\"Gauntlets Galore\"\ndisplayURL=\"https://github.com/Bomberbro45/Gauntlets-Galore\"\ndescription=\"\"\"A mod that adds various types of gauntlets to Minecraft with special abilities.\"\"\"\nlogoFile=\"gauntlets_logo.png\"\n\n[[dependencies.gauntlets]]\n    modId=\"neoforge\"\n    mandatory=true\n    versionRange=\"[1,)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n\n[[dependencies.gauntlets]]\n    modId=\"minecraft\"\n    mandatory=true\n    versionRange=\"[1.26.2,1.27)\"\n    ordering=\"NONE\"\n    side=\"BOTH\"\n\n[[dependencies.gauntlets]]\n    modId=\"bettercombat\"\n    mandatory=false\n    versionRange=\"[2.0,)\"\n    ordering=\"AFTER\"\n    side=\"BOTH\"\n
+modLoader="javafxmod"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="gauntlets"
+version="${file.jarVersion}"
+displayName="Gauntlets Galore"
+displayURL="https://github.com/Bomberbro45/Gauntlets-Galore"
+description="""A mod that adds various types of gauntlets to Minecraft with special abilities."""
+logoFile="gauntlets_logo.png"
+
+[[dependencies.gauntlets]]
+    modId="neoforge"
+    mandatory=true
+    versionRange="[1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.gauntlets]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.26.2,1.27)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.gauntlets]]
+    modId="bettercombat"
+    mandatory=false
+    versionRange="[2.0,)"
+    ordering="AFTER"
+    side="BOTH"

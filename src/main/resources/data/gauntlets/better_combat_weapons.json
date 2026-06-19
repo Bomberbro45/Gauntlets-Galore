@@ -1,0 +1,108 @@
+{
+  "values": {
+    "gauntlets:leather_gauntlet": {
+      "speed": 1.6,
+      "damage": 3.0,
+      "range": 3.5,
+      "knockback_horizontal": 0.5,
+      "knockback_vertical": 0.3,
+      "stamina_usage": 5
+    },
+    "gauntlets:stone_gauntlet": {
+      "speed": 1.7,
+      "damage": 4.5,
+      "range": 3.5,
+      "knockback_horizontal": 0.6,
+      "knockback_vertical": 0.4,
+      "stamina_usage": 6
+    },
+    "gauntlets:copper_gauntlet": {
+      "speed": 1.8,
+      "damage": 5.0,
+      "range": 3.5,
+      "knockback_horizontal": 0.7,
+      "knockback_vertical": 0.5,
+      "stamina_usage": 6
+    },
+    "gauntlets:iron_gauntlet": {
+      "speed": 1.75,
+      "damage": 6.0,
+      "range": 3.5,
+      "knockback_horizontal": 0.8,
+      "knockback_vertical": 0.5,
+      "stamina_usage": 7
+    },
+    "gauntlets:gold_gauntlet": {
+      "speed": 2.0,
+      "damage": 7.0,
+      "range": 3.5,
+      "knockback_horizontal": 0.9,
+      "knockback_vertical": 0.6,
+      "stamina_usage": 7
+    },
+    "gauntlets:redstone_gauntlet": {
+      "speed": 1.8,
+      "damage": 5.0,
+      "range": 3.5,
+      "knockback_horizontal": 0.7,
+      "knockback_vertical": 0.45,
+      "stamina_usage": 6
+    },
+    "gauntlets:lapis_gauntlet": {
+      "speed": 1.75,
+      "damage": 6.0,
+      "range": 3.5,
+      "knockback_horizontal": 0.75,
+      "knockback_vertical": 0.5,
+      "stamina_usage": 7
+    },
+    "gauntlets:emerald_gauntlet": {
+      "speed": 1.85,
+      "damage": 7.5,
+      "range": 3.5,
+      "knockback_horizontal": 0.85,
+      "knockback_vertical": 0.55,
+      "stamina_usage": 8
+    },
+    "gauntlets:diamond_gauntlet": {
+      "speed": 1.9,
+      "damage": 9.0,
+      "range": 3.5,
+      "knockback_horizontal": 1.0,
+      "knockback_vertical": 0.6,
+      "stamina_usage": 9
+    },
+    "gauntlets:netherite_gauntlet": {
+      "speed": 2.0,
+      "damage": 10.0,
+      "range": 3.5,
+      "knockback_horizontal": 1.2,
+      "knockback_vertical": 0.7,
+      "stamina_usage": 10
+    },
+    "gauntlets:piston_gauntlet": {
+      "speed": 1.85,
+      "damage": 7.0,
+      "range": 3.5,
+      "knockback_horizontal": 1.5,
+      "knockback_vertical": 0.8,
+      "stamina_usage": 8
+    },
+    "gauntlets:anvil_gauntlet": {
+      "speed": 1.6,
+      "damage": 11.0,
+      "range": 3.5,
+      "knockback_horizontal": 0.9,
+      "knockback_vertical": 0.6,
+      "stamina_usage": 10
+    },
+    "gauntlets:dripstone_gauntlet": {
+      "speed": 1.8,
+      "damage": 6.5,
+      "range": 3.5,
+      "knockback_horizontal": 0.8,
+      "knockback_vertical": 0.5,
+      "stamina_usage": 7
+    }
+  }
+}
